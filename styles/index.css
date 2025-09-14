@@ -1,0 +1,424 @@
+.header_leftside {
+    width: 518px;
+    height: 331px;
+    display: flex;
+    position: relative;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 44px;
+    color: 2F281E;
+    line-height: 54px;
+}
+
+.header {
+    width: 100%;
+    height: 494.83px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+
+.paragraph_text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.header_buttons {
+    width: 366px;
+    height: 53px;
+    display: flex;
+    position: relative;
+}
+
+.get_started {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: auto;
+    background-color: orange;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    width: 175px;
+    height: 53px;
+}
+
+.get_started:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.watch_video {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: orange;
+    background-color: white;
+    border: none;
+    margin-left: 25px;
+    position: relative;
+}
+
+.watch_video:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.cheer {
+    width: 604.35px;
+    height: 494.83px;
+}
+
+.triangle {
+    position: relative;
+    top: 4px;
+    right: 8px;
+}
+
+.navigation {
+    width: 100%;
+    height: 78px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+
+.logo {
+    width: 185.34px;
+    height: 31.97px;
+    display: flex;
+    position: relative;
+    align-self: center;
+    right: 190px;
+}
+
+.nav_choices {
+    width: 350px;
+    height: 28px;
+    display: flex;
+    position: relative;
+    align-self: center;
+    left: 75px;
+}
+
+.nav_pages {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 28px;
+    background-color: white;
+    border: none;
+    display: flex;
+    position: relative;
+    margin-right: 15px;
+}
+
+.nav_pages:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.nav_buttons {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    left: 150px;
+}
+
+.nav_SignIn {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    line-height: auto;
+    color:steelblue;
+    background-color: white;
+    border-color: gainsboro;
+    width: 102px;
+    height: 46px;
+    border-radius: 4px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    margin-right: 18px;
+}
+
+.nav_SignIn:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    /* background-color: orange; */
+}
+
+.nav_SignUp {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    line-height: auto;
+    color: white;
+    background-color: orange;
+    border-color: orange;
+    border: none;
+    width: 102px;
+    height: 46px;
+    border-radius: 4px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav_SignUp:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    /* background-color: white; */
+}
+
+.feature {
+    width: 100%;
+    height: 543px;
+    display: grid;
+    position: relative;
+    margin-top: 100px;
+    justify-content: center;
+}
+
+.feature_header {
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+    width: 539px;
+    height: 108px;
+    display: flex;
+    position: absolute;
+    justify-self: center;
+    margin-bottom: 54px;
+}
+
+.card_container {
+    width: 1095px;
+    height: 204px;
+    display: flex;
+    position: relative;
+    align-self: end;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.card {
+    font-family: 'Poppins', sans-serif;
+    width: 240px;
+    height: 178px;
+    position: relative;
+}
+
+.feature_button {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    width: 175px;
+    height: 53px;
+    border-radius: 4px;
+    background-color: orange;
+    border: none;
+    color: white;
+    margin-top: 0px;
+    display: flex;
+    position: relative;
+    justify-self: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 34px;
+}
+
+.feature_button:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.effortless_validation {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    width: 100%;
+    height: 574px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    margin-top: 115px;
+    left: 8px;
+}
+
+.effortless_validation_text {
+    width: 486px;
+    height: 531px;
+    margin-right: 104px;
+    
+}
+
+.ev_card .m_card {
+    width: 486px;
+    height: 90px;
+}
+
+.effortless_validation_image {
+    width: 520px;
+    height: 574px;
+    display: flex;
+    position: relative;
+    margin-left: 104px;
+}
+
+.product_managers {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    width: 100%;
+    height: 521px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin-top: 101px;
+}
+
+.product_managers_textbox {
+    width: 486px;
+    height: 427px;
+    position: relative;
+    display: grid;
+}
+
+.pm_card {
+    width: 450px;
+    height: 52px;
+    display: flex;
+    position: relative;
+    margin-top: 30px;
+}
+
+.product_managers_img {
+    width: 535px;
+    height: 521px;
+    display: flex;
+    position: relative;
+    margin-right: 100px;
+}
+
+.icon_orange_checkmark {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    position: relative;
+    margin-right: 30px;
+}
+
+.marketers {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 26px;
+    width: 100%;
+    height: 574px;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    margin-top: 115px;
+    left: 8px;
+}
+
+.marketers_textbox {
+    width: 486px;
+    height: 531px;
+    margin-right: 104px;
+}
+
+.footer {
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    height: 308px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 146px;
+    transform: translateY(146px);
+}
+
+.links_footer {
+    font-size: 16px;
+    font-weight: 400px;
+    text-align: top;
+    width: 118px;
+    height: 205px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 126px;
+}
+
+.phone_boxspace {
+    font-weight: bold;
+    font-size: 20px;
+    width: 325px;
+    height: 199px;
+    text-align: left;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 82px;
+}
+
+.phone_box {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 28px;
+    width: 325px;
+    height: 48px;
+    color: lightblue; 
+    border-width: 2px;
+    border-style: solid;
+    border-color: lightblue;
+    border-radius: 4px;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+.phone_boxspace_btn {
+    font-weight: bold;
+    font-size: 16px;
+    background-color: orange;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    width: 131px;
+    height: 39px;
+    position: absolute;
+    top: 182px;
+}
+
+.logo_footer {
+    width: 185px;
+    height: 32px;
+    top: 18px;
+    position: relative;  
+}
+
+.footer_line {
+    width: 1109px;
+    height: 2px;
+    background-color: lightblue;
+    color: lightblue;
+    border-color: lightblue;
+    border: 1px;
+    display: flex;
+    position: absolute;
+    transform: translateY(-102px);
+}
+
+.hover:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
